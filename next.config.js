@@ -2,6 +2,11 @@
 
 const nextConfig = {
   reactStrictMode: true,
+  // Render pages one at a time to stay within DatoCMS rate limits
+  experimental: {
+    cpus: 1,
+    staticGenerationMaxConcurrency: 1
+  },
   images: {
     remotePatterns: [
       {
